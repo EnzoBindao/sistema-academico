@@ -1,0 +1,15 @@
+# Arquivos gerados na compilacao
+*.exe
+*.o
+sistema_academico
+
+# Banco gerado ao rodar o programa
+*.db
+
+# Python
+__pycache__/
+
+# Editor e sistema
+.vscode/
+Thumbs.db
+desktop.ini
